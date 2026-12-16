@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jules Motion — Confidentialité et suppression des données</title>
+<style>body{margin:0 auto;max-width:720px;padding:32px 20px 64px;font:16px/1.6 system-ui,sans-serif;background:#111110;color:#f2efe9}a{color:#ff6b47}h1{line-height:1.25}h2{margin-top:32px;font-size:20px}code{background:#222220;padding:1px 6px;border-radius:4px;word-break:break-all}.muted{color:#989389}</style>
+</head>
+<body>
+<nav><a href="index.html">Présentation et conditions</a> · <a href="confidentialite.html">Confidentialité et suppression des données</a></nav>
+<h1>Confidentialité et suppression des données</h1>
+<p class="muted">Jules Motion, outil personnel de préparation et de planification vidéo. Mise à jour le 16 décembre 2026.</p>
+
+<h2>Données conservées sur l'ordinateur</h2>
+<p>L'auteur de Jules Motion n'exploite aucun serveur pour l'application et ne reçoit aucune de ces données. L'application ne contient ni mesure d'audience ni publicité. Sous Windows, elles sont enregistrées dans <code>%APPDATA%\com.julesmotion.desktop</code> :</p>
+<ul>
+<li>réglages, clé OpenRouter et clés développeur TikTok ;</li>
+<li>avec l'API officielle TikTok (autorisations <code>user.info.basic</code> et <code>video.publish</code>) : jetons d'accès et de renouvellement, identifiant du compte, nom affiché et photo de profil ;</li>
+<li>avec la connexion par session navigateur : cookies de session TikTok, dans un profil local dédié ;</li>
+<li>thématique, scripts, planning, journal, vidéos montées et vidéos de fond importées.</li>
+</ul>
+<p>Les clés et les jetons sont stockés <strong>sans chiffrement par l'application</strong>. Toute personne ayant accès à la session de l'ordinateur peut les lire.</p>
+
+<h2>Données envoyées à d'autres services</h2>
+<ul>
+<li><strong>TikTok</strong> : connexion, vidéos, légendes et hashtags à publier.</li>
+<li><strong>OpenRouter</strong> et les fournisseurs de modèles : thématique, idées, titres précédents et, pour la recherche de niche, nom affiché du compte relié par l'API.</li>
+<li><strong>Microsoft (synthèse vocale Edge)</strong> : texte des scripts à lire.</li>
+</ul>
+<p>Chaque service applique sa propre politique de confidentialité. Les jetons TikTok ne sont envoyés ni à OpenRouter ni au service vocal.</p>
+
+<h2 id="suppression">Supprimer les données liées au compte</h2>
+<p>Les données étant sur l'ordinateur de l'utilisateur, il les supprime lui-même :</p>
+<ol>
+<li>Dans l'écran <em>TikTok</em>, cliquer sur <em>Déconnecter</em> pour chaque méthode utilisée. Cela efface les jetons ou la session sur l'ordinateur.</li>
+<li>Dans TikTok, retirer l'accès de l'application dans les paramètres de sécurité et d'autorisations du compte. La déconnexion dans Jules Motion ne le fait pas à votre place.</li>
+<li>Pour tout effacer : désactiver <em>Lancer avec Windows</em>, quitter l'application, la désinstaller, puis supprimer les dossiers <code>%APPDATA%\com.julesmotion.desktop</code> et <code>%LOCALAPPDATA%\com.julesmotion.desktop</code>.</li>
+<li>Les vidéos déjà publiées se suppriment depuis TikTok. Les données reçues par les autres services relèvent de leurs politiques.</li>
+</ol>
+<p>Pour une question ou une demande de suppression, utiliser <a href="https://github.com/juleszenithcloud-boop/jules-motion-legal/issues">la page de contact du projet</a>. Elle est publique : n'y écrivez ni jeton, ni clé, ni information personnelle.</p>
+
+<h2 lang="en">Privacy and data deletion (English)</h2>
+<p lang="en">Jules Motion stores its data only on the user's computer: settings, API keys, TikTok OAuth tokens and basic profile (display name, avatar, account ID) or TikTok session cookies, scripts, schedule and videos. Keys and tokens are not encrypted by the application. The developer runs no server and receives none of this data. Content needed to work is sent to TikTok, OpenRouter (text generation) and Microsoft Edge text-to-speech. To delete data: disconnect TikTok in the app, revoke the app's access in your TikTok account settings, then uninstall and delete the <code>com.julesmotion.desktop</code> folders in <code>%APPDATA%</code> and <code>%LOCALAPPDATA%</code>. Questions and deletion requests: use the contact page above (public, do not post secrets).</p>
+</body>
+</html>
