@@ -1,0 +1,11 @@
+{
+  "client_id": "https://juleszenithcloud-boop.github.io/jules-motion-legal/elevenlabs-client.json",
+  "client_name": "Jules Motion",
+  "client_uri": "https://juleszenithcloud-boop.github.io/jules-motion-legal/",
+  "policy_uri": "https://juleszenithcloud-boop.github.io/jules-motion-legal/confidentialite.html",
+  "redirect_uris": ["http://localhost:47813/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
